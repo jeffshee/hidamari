@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: hidamari\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-07-10 02:19+0900\n"
-"PO-Revision-Date: 2026-11-07 23:46-0300\n"
+"PO-Revision-Date: 2026-12-08 12:07-0300\n"
 "Last-Translator: mluna81 <lunamarcus@proton.me>\n"
 "Language-Team: \n"
 "Language: pt_BR\n"
@@ -43,9 +43,9 @@ msgid ""
 " ・Click the refresh button"
 msgstr ""
 "Como adicionar vídeos locais:\n"
-"・Clique no ícone de pasta para abrir a pasta do Hidamari\n"
-"・Coloque seus vídeos lá\n"
-"・Clique no botão de atualizar"
+" ・Clique no ícone de pasta para abrir a pasta do Hidamari\n"
+" ・Coloque seus vídeos lá\n"
+" ・Clique no botão de atualizar"
 
 #: src/hidamari/gui/control.py:246
 msgid "Oops!"
@@ -53,7 +53,7 @@ msgstr "Opa!"
 
 #: src/hidamari/gui/control.py:265
 msgid "No Video Selected"
-msgstr "Nenhum Vídeo Selecionado"
+msgstr "Nenhum vídeo selecionado"
 
 #: src/hidamari/gui/control.py:267
 msgid ""
@@ -98,12 +98,12 @@ msgstr "Mostrar o Hidamari"
 #.
 #: src/hidamari/menu.py:100
 msgid "Toggle Mute Audio"
-msgstr "Ativar/Desativar Áudio"
+msgstr "Silenciar/reativar áudio"
 
 #.
 #: src/hidamari/menu.py:103 src/hidamari/assets/control.ui:832
 msgid "Toggle Play/Pause"
-msgstr "Reproduzir/Pausar"
+msgstr "Reproduzir/pausar"
 
 #.
 #: src/hidamari/menu.py:106
@@ -193,7 +193,7 @@ msgid ""
 "<span size=\"x-large\"><b>Local Video</b></span>\n"
 "Videos located in Hidamari folder"
 msgstr ""
-"<span size=\"x-large\"><b>Vídeo Local</b></span>\n"
+"<span size=\"x-large\"><b>Vídeo local</b></span>\n"
 "Vídeos localizados na pasta do Hidamari"
 
 #: src/hidamari/assets/control.ui:355
@@ -210,7 +210,7 @@ msgstr "Aplicar"
 
 #: src/hidamari/assets/control.ui:452
 msgid "Local Video"
-msgstr "Vídeo Local"
+msgstr "Vídeo local"
 
 #: src/hidamari/assets/control.ui:465
 msgid ""
@@ -250,12 +250,12 @@ msgid ""
 "<span size=\"x-large\"><b>Web Page</b></span>\n"
 "Set a web page as wallpaper"
 msgstr ""
-"<span size=\"x-large\"><b>Página Web</b></span>\n"
-"Defina uma página da Web como papel de parede"
+"<span size=\"x-large\"><b>Página web</b></span>\n"
+"Defina uma página da web como papel de parede"
 
 #: src/hidamari/assets/control.ui:640
 msgid "<b>Web Page URL</b>"
-msgstr "<b>URL da Página Web</b>"
+msgstr "<b>URL da página web</b>"
 
 #: src/hidamari/assets/control.ui:681
 msgid ""
@@ -267,7 +267,7 @@ msgstr ""
 
 #: src/hidamari/assets/control.ui:713
 msgid "<b>Local Web Page</b>"
-msgstr "<b>Página Web Local</b>"
+msgstr "<b>Página web local</b>"
 
 #: src/hidamari/assets/control.ui:727
 msgid "Alternately, you can choose a HTML file on your PC"
@@ -275,4 +275,4 @@ msgstr "Alternativamente, você pode escolher um arquivo HTML no seu PC"
 
 #: src/hidamari/assets/control.ui:790
 msgid "Web Page"
-msgstr "Página Web"
+msgstr "Página web"
