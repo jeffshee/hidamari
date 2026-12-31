@@ -578,12 +578,13 @@ class VideoPlayer(BasePlayer):
                     fade_interval=self.config[CONFIG_KEY_FADE_INTERVAL],
                 )
 
-    def monitor_sync(self):
+        def monitor_sync(self):
         primary_monitor = None
         for monitor, _window in self.windows.items():
-            if monitor.is_primary:
+            if monitor.is_primary():
                 primary_monitor = monitor
                 break
+
         if primary_monitor:
             for monitor, window in self.windows.items():
                 if monitor == primary_monitor:
