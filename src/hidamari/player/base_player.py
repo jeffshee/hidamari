@@ -76,15 +76,23 @@ class BasePlayer(Gtk.Application):
 
     def _on_monitor_added(self, _, gdk_monitor, *args):
         logger.info("[Player] monitor-added")
-        self.windows[gdk_monitor] = None
+        if gdk_monitor not in self.windows:
+            self.windows[gdk_monitor] = None
         self.do_activate()
 
     def _on_monitor_removed(self, _, gdk_monitor, *args):
         logger.info("[Player] monitor-removed")
-        del self.windows[gdk_monitor]
+        window = self.windows.pop(gdk_monitor, None)
+        if window is not None:
+            if hasattr(window, "cleanup"):
+                window.cleanup()
+            window.destroy()
 
     def do_startup(self):
         Gtk.Application.do_startup(self)
+        # Keep the player alive if all monitors disconnect temporarily
+        # (e.g. HDMI standby/hotplug) so it can recover on monitor-added.
+        self.hold()
 
     def do_activate(self):
         for monitor in self.windows:
